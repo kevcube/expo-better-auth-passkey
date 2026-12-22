@@ -13,7 +13,7 @@
     "@better-auth/passkey": "1.7.7",
     "@expo/metro-runtime": "~57.0.16",
     "@opentelemetry/api": "^1.9.0",
-    "better-auth": "1.7.7",
+    "better-auth": "1.7.16",
     "expo": "57.0.26",
     "expo-better-auth-passkey": "workspace:*",
     "expo-constants": "~57.0.11",
